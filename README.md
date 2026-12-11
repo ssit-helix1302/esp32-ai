@@ -48,7 +48,7 @@ esp32-ai/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ssit-helix1302/esp32-ai.git
 cd esp32-ai
 ```
 
